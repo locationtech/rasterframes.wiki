@@ -10,9 +10,21 @@ The target audience for the _RasterFrames User's Manual_ is the intermediate dat
 
 The user may or may not be familiar with Apache Spark, so they should also be guided in filling in requisite knowledge there, particularly highlighting the scalability benefits over, say, a rasterio/Pandas-only solution (but that we interop with them too).
 
+The users' goals with EO data are could be from a number of different perspectives:
+
+* Creating map layers
+* Statistical analysis
+* Machine learning
+* Change detection
+* Chip preparation
+
+While the emphasis of the documentation should be on the core capabilities (and flexibility therein) of RasterFrames, a nod toward these various needs in the examples shown can go a long way in helping the user understand appropriateness of the library to their problem domain.
+
 ## Pedagogical Technique
 
-The documentation shall emphasize the use of executable code examples, with interspersed prose to explain them. The RasterFrames tooling supports the `.pymd` (Python Markdown) format whereby delimited code blocks are evaluated at build time in order to include output/results. The project currently uses ['Pweave'](http://mpastell.com/pweave/chunks.html) to do this (this may change, but `.pymd` will remain the srouce format). `Pweave` also has the ability to convert `.pymd` to Jupyter Notebooks, which may serve useful.
+The documentation shall emphasize the use of executable code examples, with interspersed prose to explain them. The RasterFrames tooling supports the `.pymd` (Python Markdown) format whereby delimited code blocks are evaluated at build time in order to include output/results. The project currently uses ['Pweave'](http://mpastell.com/pweave/chunks.html) to do this (this may change, but `.pymd` will remain the source format). `Pweave` also has the ability to convert `.pymd` to Jupyter Notebooks, which may serve useful. Through this process we can be assured that any examples shown are code the user can copy into their own projects.
+
+Visuals are always helpful, but even more so when there's a lot of code involved that needs continual contextualization and explanation. `Pweave` supports rendering of `matplotlib` charts/images, a capability we should make use of. Furthermore, where beneficial, we should create diagrams or other visuals to help express concepts and relationships.
  
 ## Polyglot Considerations
 
@@ -29,4 +41,11 @@ In the long term I'd love to see Python, Scala, and SQL all treated in equal foo
 ## User Journey
 
 As noted in the _Target Audience_ section, the documentation needs to guide the user through process from curiosity around EO data to scalable processing of it. Within the first section or so the user should see an example that reads an image and does something somewhat compelling with it, noting that the same code will work on a laptop with a small amount of imagery, as well as on 100s of computers with TB (or more) of imagery. Problems "solved in the small" can be grown to "global scale".
+
+
+
+## Hiccups
+
+During the documentation process we are likely to run into problems whereby the goal of the writer is inhibited by a bug or capability gap in the code. We should use this opportunity to improve the library to provide the optimal user experience before resorting to workarounds or hacks or addition of what might seem to be arbitrary complexity.
+
 
