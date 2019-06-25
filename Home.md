@@ -1,1 +1,1 @@
-Welcome to the rasterframes wiki!
+Please see http://rasterframes.io for the official documentation.
