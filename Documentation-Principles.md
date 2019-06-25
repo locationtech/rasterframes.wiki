@@ -55,20 +55,20 @@ The preliminary outline is a follows, but is open for refinement, rethinking, et
 1. Description
 2. Architecture
 3. Getting Started
-  * `pyspark` shell
-  * Jupyter Notebook
-  * Standalone Python Script
+    * `pyspark` shell
+    * Jupyter Notebook
+    * Standalone Python Script
 4. Raster Data I/O
-  * Reading Raster Data
-  * Writing Raster Data
+    * Reading Raster Data
+    * Writing Raster Data
 5. Spatial Relations
 6. Raster Processing
-  * Local Algebra
-  * “NoData” Handling
-  * Aggregation
-  * Time Series
-  * Spark ML Support
-  * Pandas and NumPy Interoperability
+    * Local Algebra
+    * “NoData” Handling
+    * Aggregation
+    * Time Series
+    * Spark ML Support
+    * Pandas and NumPy Interoperability
 7. Cookbook Examples
 8. Extended Examples / Case Studies
 9. Function Reference
