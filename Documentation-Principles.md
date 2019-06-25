@@ -1,5 +1,9 @@
 With the planned rewrite of the _RasterFrames Users' Manual_, I thought it helpful to make concrete a number of  goals and considerations.
 
+## Title
+
+The project is "RasterFrames". Documentation shall use the name "RasterFrames". The RasterFrames runtime is deployed in two forms: `rasterframes` (for Scala/Java/SQL-only), and `pyrasterframes` (Python). But the user should know and think of the project as one thing: RasterFrames.
+
 ## Polyglot Considerations
 
 In terms of implementation, RasterFrames is a Scala project first. All algorithmic, data modeling, and heavy lifting, etc. should be implemented in Scala.
