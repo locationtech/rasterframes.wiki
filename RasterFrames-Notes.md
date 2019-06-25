@@ -1,0 +1,1 @@
+Notes on RasterFrames. Please see http://rasterframes.io for the official documentation.
