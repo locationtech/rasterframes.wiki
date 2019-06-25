@@ -6,7 +6,7 @@ The project is "RasterFrames". Documentation shall use the name "RasterFrames". 
 
 ## Format
 
-The documentation shall be rendered in Markdown (`.md`) and Python Markdown (`.pymd`). The source of this documentation is committed in the same project as the code, in `pyrasterframes/src/main/python/docs`.
+The documentation shall be rendered in Markdown (`.md`) and Python Markdown (`.pymd`). The source of this documentation is committed in the same project as the code, in `pyrasterframes/src/main/python/docs`. Additional details on processing the docs can be found [here](https://github.com/locationtech/rasterframes/tree/develop/pyrasterframes#running-python-markdown-sources).
 
 ## Target Audience
 
@@ -48,22 +48,30 @@ In the long term I'd love to see Python, Scala, and SQL all treated in equal foo
 
 As noted in the _Target Audience_ section, the documentation needs to guide the user through process from curiosity around EO data to scalable processing of it. Within the first section or so the user should see an example that reads an image and does something somewhat compelling with it, noting that the same code will work on a laptop with a small amount of imagery, as well as on 100s of computers with TB (or more) of imagery. Problems "solved in the small" can be grown to "global scale".
 
-The preliminary outline is a follows
+With a "journey" focus, concepts and capabilities are introduced incrementally, building upon previous examples and concepts, adding more complexity as it develops. 
 
-PyRasterFrames docs  
-Description
-Getting started
-Raster data I/O
-Input
-Output
-Raster processing
-Local algebra
-Handling nodata
-Aggregation
-Time series
-More...
-Installation 
+The preliminary outline is a follows, but is open for refinement, rethinking, etc.
 
+1. Description
+2. Architecture
+3. Getting Started
+  * `pyspark` shell
+  * Jupyter Notebook
+  * Standalone Python Script
+4. Raster Data I/O
+  * Reading Raster Data
+  * Writing Raster Data
+5. Spatial Relations
+6. Raster Processing
+  * Local Algebra
+  * “NoData” Handling
+  * Aggregation
+  * Time Series
+  * Spark ML Support
+  * Pandas and NumPy Interoperability
+7. Cookbook Examples
+8. Extended Examples / Case Studies
+9. Function Reference
 
 ## Hiccups
 
