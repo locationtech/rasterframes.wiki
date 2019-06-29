@@ -4,9 +4,9 @@ Proposed python aliases over different use cases for `RasterSource`.
 
 In this context, user expects a multiband file to produce one column per band. 
 
-`spark.read.geotiff(str)` - read a geotiff from uri or file path
+~~`spark.read.geotiff(str)` - read a geotiff from uri or file path~~
 
-`spark.read.gdal(str)` - read a binary format that gdal can open from uri or file; possibly in this case checking that GDAL is available
+~~`spark.read.gdal(str)` - read a binary format that gdal can open from uri or file; possibly in this case checking that GDAL is available~~
 
 `spark.read.raster(str)` or `list(str)` - pretty much the same as `gdal` pass in any uri.
 
