@@ -12,6 +12,12 @@ The documentation shall be rendered in Markdown (`.md`) and Python Markdown (`.p
 
 The target audience for the _RasterFrames User's Manual_ is the intermediate data scientist or developer, already adept at either Python or Scala. Eventually this should be expanded to include SQL adepts. This user may or may not be an expert at EO data usage, so attention to jargon, undefined terms, new concepts etc. should be kept in mind, making use of authoritative external resources to fill in knowledge. 
 
+> Enumerate concepts they are aware of, including:
+> * Scene discretization
+> * Temporal revisit rate
+> * Spatial resolution
+> * Spatial extent
+
 The user may or may not be familiar with Apache Spark, so they should also be guided in filling in minimum requisite knowledge. At a minimum we have to explain what a `SparkSession` is, and that we have to configure it; note the difference between an "action" and "transformation"; what a "collect" action is, and the consequences if the data is large; awareness of partitioning.
 
 There's also an opportunity to emphasize the scalability benefits over, say, a rasterio/Pandas-only solution (but that we interop with them too).
