@@ -28,7 +28,11 @@ Example
 
 `spark.read.raster({'red': '/data/B01.tif', 'green': '/data/B02.tif'})`
 
-This could also be provided for `geotiff` and `gdal` aliases and would make sense for many use cases.
+~~This could also be provided for `geotiff` and `gdal` aliases and would make sense for many use cases.~~
+
+> _Question_:
+> Is the purpose of this path to save the user from having to go the extra step of instantiating
+> a Spark or Pandas DataFrame?
 
 ## Reading many files from a (Geo)Pandas (Geo)DataFrame 
 
