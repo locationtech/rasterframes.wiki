@@ -40,7 +40,7 @@ Python API should anticipate receiving a Pandas DataFrame or GeoPandas GeoDataFr
 
 Example:
 
-`spark.read.raster_catalog(df, uri_columns=['red', 'nir', 'swir22'])`
+`spark.read.raster_catalog(df, catalog_col_names=['red', 'nir', 'swir22'])`
 
 As noted in [#168](https://github.com/locationtech/rasterframes/issues/168) important to pass along columns not in the `uri_columns`. Currently uri_columns is named `catalog_col_names`; but that becomes ambiguous if we fix 168; other alternatives are raster_uri_columns, raster_pointers, ?? 
 
