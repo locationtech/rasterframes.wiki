@@ -1,4 +1,5 @@
-This document outlines some concrete considerations for the planned rewrite of the _RasterFrames Users' Manual_.
+This document outlines some concrete considerations for the planned rewrite of the _RasterFrames Users' Manual_. 
+See [`docs/README.md`](https://github.com/locationtech/rasterframes/blob/develop/docs/README.md) for technical details on the mechanics of building the documentation.
 
 ## Title
 
