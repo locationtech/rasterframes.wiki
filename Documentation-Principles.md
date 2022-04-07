@@ -1,1 +1,0 @@
-Please [go here](https://github.com/locationtech/rasterframes/blob/develop/docs/documentation-principles.md).
